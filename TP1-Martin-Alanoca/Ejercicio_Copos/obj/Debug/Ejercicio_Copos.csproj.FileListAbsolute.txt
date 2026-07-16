@@ -1,0 +1,7 @@
+C:\Users\alano\source\repos\TP1-Martin-Alanoca\Ejercicio_Copos\bin\Debug\Ejercicio_Copos.exe.config
+C:\Users\alano\source\repos\TP1-Martin-Alanoca\Ejercicio_Copos\bin\Debug\Ejercicio_Copos.exe
+C:\Users\alano\source\repos\TP1-Martin-Alanoca\Ejercicio_Copos\bin\Debug\Ejercicio_Copos.pdb
+C:\Users\alano\source\repos\TP1-Martin-Alanoca\Ejercicio_Copos\obj\Debug\Ejercicio_Copos.csproj.AssemblyReference.cache
+C:\Users\alano\source\repos\TP1-Martin-Alanoca\Ejercicio_Copos\obj\Debug\Ejercicio_Copos.csproj.CoreCompileInputs.cache
+C:\Users\alano\source\repos\TP1-Martin-Alanoca\Ejercicio_Copos\obj\Debug\Ejercicio_Copos.exe
+C:\Users\alano\source\repos\TP1-Martin-Alanoca\Ejercicio_Copos\obj\Debug\Ejercicio_Copos.pdb
